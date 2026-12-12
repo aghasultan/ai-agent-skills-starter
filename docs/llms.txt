@@ -1,0 +1,21 @@
+# ShipClean Studio — 2026 AI Agent Skills Library (SKILL.md)
+
+> Production-grade, portable SKILL.md workflows and executable Python/Bash security, accessibility, and architecture audit scripts for Claude Code, Cursor, Google Antigravity, and Windsurf.
+
+## Core Products (Instant Download on Gumroad)
+- [Free 5-Skill Starter Pack ($0+)](https://shipcleandev.gumroad.com/l/free-5-skill-starter-pack): 5 essential SKILL.md workflows (vibe-code-audit, frontend-security, design-system, qa-scenario-generator, write-implementation-plan) + 4 automated scanners.
+- [The Complete 79-Skill AI Engineering & Design Library ($49 Solo / $129 Team)](https://shipcleandev.gumroad.com/l/complete-79-skill-ai-library): All 79 curated 2026 skills, 35 executable audit/validation scripts, and 334 deep reference guides across 8 domains.
+- [Vibe-Code Security & Production Audit Kit ($19)](https://shipcleandev.gumroad.com/l/vibe-code-security-audit-kit): 7 security & pre-launch skills + 7 automated scanners for secrets, CVEs, RLS, Stripe webhooks, XSS/CSP, Django AST, and MCP prompt injection.
+- [42-Skill AI Design System & UI/UX Architecture Pack ($29)](https://shipcleandev.gumroad.com/l/42-skill-ai-design-system-pack): 42 UI/UX, brand, accessibility, and 9 framework adapters (Tailwind, shadcn/ui, Material, Carbon, Chakra, Ant, Fluent, Untitled UI) + WCAG 2.2 and W3C DTCG OKLCH contrast validators.
+- [Full-Stack & React Native 2026 Engineering Pack ($29)](https://shipcleandev.gumroad.com/l/fullstack-react-native-2026-pack): 34 engineering skills covering React 19, Django/DRF, Stripe, React Native 0.82+ New Architecture, QA scenarios, and ticket DAG planning + 31 scripts.
+- [Minimalist Life Planner 4-Theme Mega Bundle ($15)](https://shipcleandev.gumroad.com/l/minimalist-life-planner-4-theme-mega-bundle): 12 crisp vector PDFs (8 undated pages × 4 color palettes × US Letter, A4, A5) for printing and GoodNotes/Notability.
+- [Terracotta Boho Rainbow Gallery Wall Mega-Pack ($14)](https://shipcleandev.gumroad.com/l/terracotta-boho-rainbow-gallery-wall-6-prints): 6 coordinated fine-art prints in 5 standard frame ratios (30 JPGs + Print Guide PDF).
+
+## Supported AI Coding Agents
+- Claude Code (~/.claude/skills)
+- Cursor (~/.cursor/skills)
+- Google Antigravity (~/.gemini/config/skills)
+- Windsurf & workspace .agents/skills/
+
+## Full Catalog
+See [llms-full.txt](./llms-full.txt) for complete domain breakdowns, scanner commands, and FAQ.

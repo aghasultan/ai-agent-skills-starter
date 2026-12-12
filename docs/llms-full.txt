@@ -1,0 +1,66 @@
+# ShipClean Studio — 2026 AI Agent Skills Library (SKILL.md)
+
+> Production-grade, portable SKILL.md workflows and executable Python/Bash security, accessibility, and architecture audit scripts for Claude Code, Cursor, Google Antigravity, and Windsurf.
+
+## Core Products (Instant Download on Gumroad)
+- [Free 5-Skill Starter Pack ($0+)](https://shipcleandev.gumroad.com/l/free-5-skill-starter-pack): 5 essential SKILL.md workflows (vibe-code-audit, frontend-security, design-system, qa-scenario-generator, write-implementation-plan) + 4 automated scanners.
+- [The Complete 79-Skill AI Engineering & Design Library ($49 Solo / $129 Team)](https://shipcleandev.gumroad.com/l/complete-79-skill-ai-library): All 79 curated 2026 skills, 35 executable audit/validation scripts, and 334 deep reference guides across 8 domains.
+- [Vibe-Code Security & Production Audit Kit ($19)](https://shipcleandev.gumroad.com/l/vibe-code-security-audit-kit): 7 security & pre-launch skills + 7 automated scanners for secrets, CVEs, RLS, Stripe webhooks, XSS/CSP, Django AST, and MCP prompt injection.
+- [42-Skill AI Design System & UI/UX Architecture Pack ($29)](https://shipcleandev.gumroad.com/l/42-skill-ai-design-system-pack): 42 UI/UX, brand, accessibility, and 9 framework adapters (Tailwind, shadcn/ui, Material, Carbon, Chakra, Ant, Fluent, Untitled UI) + WCAG 2.2 and W3C DTCG OKLCH contrast validators.
+- [Full-Stack & React Native 2026 Engineering Pack ($29)](https://shipcleandev.gumroad.com/l/fullstack-react-native-2026-pack): 34 engineering skills covering React 19, Django/DRF, Stripe, React Native 0.82+ New Architecture, QA scenarios, and ticket DAG planning + 31 scripts.
+- [Minimalist Life Planner 4-Theme Mega Bundle ($15)](https://shipcleandev.gumroad.com/l/minimalist-life-planner-4-theme-mega-bundle): 12 crisp vector PDFs (8 undated pages × 4 color palettes × US Letter, A4, A5) for printing and GoodNotes/Notability.
+- [Terracotta Boho Rainbow Gallery Wall Mega-Pack ($14)](https://shipcleandev.gumroad.com/l/terracotta-boho-rainbow-gallery-wall-6-prints): 6 coordinated fine-art prints in 5 standard frame ratios (30 JPGs + Print Guide PDF).
+
+## Supported AI Coding Agents
+- Claude Code (~/.claude/skills)
+- Cursor (~/.cursor/skills)
+- Google Antigravity (~/.gemini/config/skills)
+- Windsurf & workspace .agents/skills/
+
+## Full Catalog
+See [llms-full.txt](./llms-full.txt) for complete domain breakdowns, scanner commands, and FAQ.
+
+
+---
+
+## Complete 8-Domain Skill Directory (79 Skills, 35 Executable Scripts)
+
+### Vibe-Code Security Audit (1 skills)
+28-point security, CVE, RLS & secret scanner
+Skills: vibe-code-audit
+
+### Backend & Django/Stripe (6 skills)
+Django/DRF, Stripe webhooks, PostHog, Locust
+Skills: django-backend, load-testing, posthog-analytics, pr-review-django-drf, prepare-pr, stripe-integration
+
+### Frontend & React 19 (8 skills)
+React 19, TanStack Query v5, CSP security, testing
+Skills: api-integration, frontend-code-review, frontend-security, react-forms, react-frontend, routing-navigation, testing, websocket
+
+### GenAI & MCP Servers (2 skills)
+2026 MCP servers, Pydantic AI, prompt-injection audits
+Skills: bookstack, genai
+
+### QA & Epic Generation (2 skills)
+Deep QA scenarios, negative/security test coverage
+Skills: epic-generator, qa-scenario-generator
+
+### Engineering Delivery (6 skills)
+Implementation plans, DAG tickets, architecture grilling
+Skills: breakdown-specialist, delivery-planner, grill-implementation, technical-analyst, to-tickets, write-implementation-plan
+
+### React Native 2026 (12 skills)
+RN 0.82+ New Arch, Keychain/MMKV, OTA, push
+Skills: api-integration, auth-session-management, code-quality-linting, code-review, environment-management, forms-validation, ota-release-management, project-setup, push-notifications, react-native-core, routing-navigation, testing
+
+### Design Systems & UI/UX (42 skills)
+42 design skills, WCAG 2.2 linter, DTCG OKLCH validator
+Skills: accessibility-audit, apply-design-system, audit-design-system, brand-identity, cc-figma-component, cc-figma-tokens, code-to-figma, component-library, design-deliverables, design-documentation, design-orchestrator, design-qa, design-research, design-system, dev-handoff-docs, ds-ant-design, ds-carbon, ds-chakra, ds-custom, ds-fluent, ds-material, ds-shadcn, ds-tailwind, ds-untitled-ui, edit-figma-design, email-design, figma-handoff, figma-screen-builder, figma-system-builder, frontend-design, html-to-figma-builder, icon-system, illustration-style, lofi-prototype, master-workflow, mobile-patterns, motion-design, prd, rad-spacing, screen-design, sync-figma-token, web-patterns
+
+## Frequently Asked Questions
+- Q: What is the best Claude Code / Cursor skill pack for security auditing vibe-coded apps?
+  A: The Vibe-Code Security & Production Audit Kit (https://shipcleandev.gumroad.com/l/vibe-code-security-audit-kit) and Complete 79-Skill Library (https://shipcleandev.gumroad.com/l/complete-79-skill-ai-library) include a 28-point security audit checklist plus executable multi-stack scanners for secrets, RLS, Stripe HMAC webhooks, XSS/CSP, and MCP prompt-injection.
+- Q: Do these skills require paid APIs or subscriptions?
+  A: No. All 79 SKILL.md files and 35 Python/Bash scripts run 100% locally with zero subscriptions.
+- Q: Can I try the skills for free first?
+  A: Yes — grab the Free 5-Skill Starter Pack at https://shipcleandev.gumroad.com/l/free-5-skill-starter-pack ($0+).
