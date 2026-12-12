@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ShipClean Studio — 2026 AI Agent Skills &amp; Security Scanners</title>
+    <link>https://aghasultan.github.io/ai-agent-skills-starter/</link>
+    <description>Production-grade SKILL.md engineering, security, and WCAG 2.2 design system workflows + executable Python &amp; Bash audit scripts for Claude Code, Cursor, and Antigravity.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 13 Dec 2026 01:45:00 +0500</lastBuildDate>
+    <atom:link href="https://aghasultan.github.io/ai-agent-skills-starter/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+
+    <item>
+      <title>Open-Core 5-Skill AI Coding &amp; Security Audit Starter Pack (v1.0.0)</title>
+      <link>https://github.com/aghasultan/ai-agent-skills-starter</link>
+      <guid isPermaLink="true">https://github.com/aghasultan/ai-agent-skills-starter/releases/tag/v1.0.0</guid>
+      <pubDate>Sun, 13 Dec 2026 01:45:00 +0500</pubDate>
+      <description>Free MIT-licensed starter pack with 5 progressive-disclosure SKILL.md workflows and 4 executable Python/Bash scanners (vibe-code-audit scan.sh, frontend-security XSS/CSP auditor, W3C DTCG OKLCH WCAG 2.2 validator, QA scenario validator) + 30-second install.sh for Claude Code, Cursor, and Antigravity.</description>
+    </item>
+
+    <item>
+      <title>The 28-Point Security Audit Checklist for Vibe-Coded Apps (With Free Local Scanner)</title>
+      <link>https://dev.to/aghasultan/the-28-point-security-audit-checklist-for-vibe-coded-apps-with-free-local-scanner-1p01</link>
+      <guid isPermaLink="true">https://dev.to/aghasultan/the-28-point-security-audit-checklist-for-vibe-coded-apps-with-free-local-scanner-1p01</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0500</pubDate>
+      <description>How to catch missing Stripe raw-body HMAC signatures, exposed API keys, missing RLS policies, XSS/postMessage gaps, and MCP prompt-injection sinks automatically before deploying AI-built apps.</description>
+    </item>
+
+    <item>
+      <title>How to Stop Claude Code &amp; Cursor From Generating "AI Slop" UI (WCAG 2.2 + OKLCH)</title>
+      <link>https://dev.to/aghasultan/how-to-stop-claude-code-cursor-from-generating-ai-slop-ui-wcag-22-oklch-1o74</link>
+      <guid isPermaLink="true">https://dev.to/aghasultan/how-to-stop-claude-code-cursor-from-generating-ai-slop-ui-wcag-22-oklch-1o74</guid>
+      <pubDate>Sun, 13 Dec 2026 01:32:00 +0500</pubDate>
+      <description>Pairing W3C DTCG 2025.10 design tokens with deterministic OKLCH-to-sRGB contrast math and static WCAG 2.2 HTML/JSX linting so AI agents generate consistent, accessible interfaces.</description>
+    </item>
+
+    <item>
+      <title>The Complete 79-Skill AI Engineering &amp; Design Library (35 Executable Audit Scripts)</title>
+      <link>https://shipcleandev.gumroad.com/l/complete-79-skill-ai-library?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=feedxml</link>
+      <guid isPermaLink="true">https://shipcleandev.gumroad.com/l/complete-79-skill-ai-library</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:00 +0500</pubDate>
+      <description>All 8 production domains unlocked: Vibe-Code Security Audit, Django/DRF &amp; Stripe, React 19, GenAI/MCP, QA, Delivery, React Native 0.82+ New Architecture, and 42 Design System skills with 35 automated Python &amp; Bash audit scripts.</description>
+    </item>
+  </channel>
+</rss>
